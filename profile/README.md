@@ -1,4 +1,6 @@
-<h1 align="center">Bottleneck 能源</h1>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/bnecko/.github/master/profile/bottleneck.png" alt="Bottleneck 能源" width="440">
+</p>
 
 <p align="center" lang="zh">为您的项目提供可维护的软件与动力</p>
 
