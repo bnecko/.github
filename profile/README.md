@@ -1,4 +1,4 @@
-<h1 align="center">Botteneck</h1>
+<h1 align="center">Bottleneck</h1>
 
 We provide power.
 
