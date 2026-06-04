@@ -1,5 +1,7 @@
-<h1 align="center">Bottleneck</h1>
+<h1 align="center">Bottleneck 能源</h1>
 
-We provide power.
+<p align="center" lang="zh">为您的项目提供可维护的软件与动力</p>
 
-*We are currently unstable. Almost every project is down and not working properly. We are sorry for the inconvenience.*
+<p align="center"><em>We provide maintainable software and power for your projects.</em></p>
+
+<p align="center"><a href="mailto:hello@bneck.com">hello@bneck.com</a></p>
